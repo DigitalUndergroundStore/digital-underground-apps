@@ -1,285 +1,285 @@
 {
-  "updated": "2026-11-30T02:10:01.172Z",
+  "updated": "2026-11-30T12:12:01.977Z",
   "articles": [
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
-      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
-      "seendate": "20261130T015524Z",
-      "domain": "aljazeera.com",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "seendate": "20261130T120353Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Philippines"
+    },
+    {
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+      "seendate": "20261130T120241Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Spain"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "seendate": "20261130T120124Z",
+      "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "seendate": "20261130T014756Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
-      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-      "seendate": "20261130T013959Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-      "seendate": "20261130T004755Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
-      "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-      "seendate": "20261130T003439Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-      "seendate": "20261130T002900Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Argentina"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
-      "seendate": "20261130T002721Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
-      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-      "seendate": "20261130T002013Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
-      "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
-      "seendate": "20261130T001727Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
-      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-      "seendate": "20261130T001434Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Chile"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
-      "title": "How Gambian women turn plastic waste into livelihoods",
-      "seendate": "20261130T001105Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
-      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-      "seendate": "20261130T000234Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-      "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-      "seendate": "20261130T000122Z",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+      "title": "Burnham must prioritise AI to protect British people and jobs, says Kendall",
+      "seendate": "20261130T120052Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
-      "title": "Triumph of the right in Spain will send shockwaves across Europe",
-      "seendate": "20261130T000022Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-      "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-      "seendate": "20261130T000000Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-      "title": "Pedro Sanchez concedes defeat in Spanish election",
-      "seendate": "20261129T235736Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
-      "title": "Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’",
-      "seendate": "20261129T235227Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-      "seendate": "20261129T234735Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "seendate": "20261129T231935Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-      "title": "Spain’s conservative People’s Party celebrates election victory",
-      "seendate": "20261129T231913Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
-      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
-      "seendate": "20261129T230820Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-      "seendate": "20261129T225953Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-      "title": "Spanish general election 2026: live results",
-      "seendate": "20261129T221943Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Chile"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-      "title": "Bukele threatens Haitian gang members if they do not surrender",
-      "seendate": "20261129T221821Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
     },
     {
       "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
       "title": "Spain’s rightwing parties win majority, ending Sánchez era",
-      "seendate": "20261129T214911Z",
+      "seendate": "20261130T115933Z",
       "domain": "theguardian.com",
       "sourcecountry": "Spain"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "seendate": "20261129T212549Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
+      "title": "Pakistan’s first astronaut in orbit returns to Earth",
+      "seendate": "20261130T114433Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
+      "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+      "seendate": "20261130T113839Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Spain"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+      "seendate": "20261130T113604Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "seendate": "20261130T113534Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "seendate": "20261129T211423Z",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+      "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+      "seendate": "20261130T112921Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+      "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+      "seendate": "20261130T112834Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/nov/30/sex-offenders-huw-edwards-interviews-jess-phillips-observer-channel-4",
+      "title": "Sex offenders could be ‘encouraged’ by Huw Edwards interviews, says Jess Phillips",
+      "seendate": "20261130T112054Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
+      "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+      "seendate": "20261130T110701Z",
       "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss",
+      "title": "Will AI make us stupid? Some studies already point to declining cognition",
+      "seendate": "20261130T110540Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+      "title": "CIA accused of decades-long cover-up over JFK assassination in new House report",
+      "seendate": "20261130T110100Z",
+      "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
-      "title": "Egypt football fans pay tribute to victims of road tragedy",
-      "seendate": "20261129T211320Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Egypt"
+      "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+      "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "seendate": "20261130T110058Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "seendate": "20261129T210057Z",
+      "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "seendate": "20261130T105311Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "seendate": "20261130T103742Z",
       "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
+      "title": "‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures",
+      "seendate": "20261130T102844Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+      "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "seendate": "20261130T102220Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "seendate": "20261130T101710Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "seendate": "20261130T101512Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+      "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+      "seendate": "20261130T101229Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "seendate": "20261130T100727Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "seendate": "20261130T095406Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "title": "Kim Jong Un to visit China, says state media",
+      "seendate": "20261130T095336Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "seendate": "20261130T095209Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "seendate": "20261130T094301Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Saudi Arabia"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+      "title": "How likely are Manchester United to be relegated from the Premier League?",
+      "seendate": "20261130T093431Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+      "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+      "seendate": "20261130T092359Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+      "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+      "seendate": "20261130T092014Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "seendate": "20261130T091358Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "seendate": "20261130T091254Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+      "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
+      "seendate": "20261130T090550Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Spain"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
+      "title": "Spain’s far right is triumphant, but the left is not defeated",
+      "seendate": "20261130T085801Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Spain"
+    },
+    {
+      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+      "seendate": "20261130T084422Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+      "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+      "seendate": "20261130T082731Z",
+      "domain": "theguardian.com",
       "sourcecountry": "Australia"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
-      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-      "seendate": "20261129T205532Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
+      "title": "Duterte victims who run Philippine cafe hope for justice",
+      "seendate": "20261130T080758Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
-      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
-      "seendate": "20261129T205316Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "seendate": "20261130T080746Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+      "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
+      "seendate": "20261130T075814Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-      "seendate": "20261129T201747Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-      "seendate": "20261129T201624Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
-      "title": "Is AIPAC losing power in the US?",
-      "seendate": "20261129T200000Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "seendate": "20261129T193445Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "seendate": "20261129T193445Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-      "seendate": "20261129T193245Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "seendate": "20261129T193023Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
-      "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
-      "seendate": "20261129T192547Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-      "title": "Over 1,000 migrants rescued off Greek coast",
-      "seendate": "20261129T192544Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "sourcecountry": "Australia"
     }
   ]
 }

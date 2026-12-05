@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-05T10:31:32.014Z",
+  "updated": "2026-12-05T18:54:40.256Z",
   "articles": [
     {
-      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
-      "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-      "seendate": "20261205T100024Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "seendate": "20261205T180807Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "seendate": "20261205T171537Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+      "title": "New York City chef dies after being beaten by youths in subway station",
+      "seendate": "20261205T170904Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "seendate": "20261205T170452Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+      "seendate": "20261205T170039Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "seendate": "20261205T170031Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "seendate": "20261205T165938Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+      "seendate": "20261205T165234Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "seendate": "20261205T165111Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+      "seendate": "20261205T164957Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+      "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+      "seendate": "20261205T164230Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+      "seendate": "20261205T163924Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "seendate": "20261205T163531Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "seendate": "20261205T162316Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+      "seendate": "20261205T162227Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+      "title": "ICE officers shoot and critically injure Texas man",
+      "seendate": "20261205T162201Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "seendate": "20261205T155601Z",
       "domain": "theguardian.com",
       "sourcecountry": "Ukraine"
     },
     {
-      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-      "seendate": "20261205T100023Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "seendate": "20261205T155550Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "seendate": "20261205T153349Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "seendate": "20261205T152027Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss",
-      "title": "Sandpapergate did not sway Bancroft selection, says Australia’s McDonald",
-      "seendate": "20261205T094703Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/5/chelsea-vs-liverpool-live-premier-league?traffic_source=rss",
-      "title": "Chelsea vs Liverpool LIVE: Premier League",
-      "seendate": "20261205T093243Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+      "seendate": "20261205T152001Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
-      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-      "seendate": "20261205T092729Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+      "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+      "seendate": "20261205T151925Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-      "seendate": "20261205T085759Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "seendate": "20261205T085440Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "seendate": "20261205T151137Z",
       "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+      "seendate": "20261205T150159Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "seendate": "20261205T084039Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
+      "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+      "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+      "seendate": "20261205T145431Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Brazil"
     },
     {
-      "url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-      "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-      "seendate": "20261205T083115Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "seendate": "20261205T141548Z",
       "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+      "seendate": "20261205T141520Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "seendate": "20261205T140748Z",
+      "domain": "theguardian.com",
       "sourcecountry": "Germany"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-      "seendate": "20261205T082725Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
+      "seendate": "20261205T140029Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Pakistan"
+      "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-      "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-      "seendate": "20261205T081715Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "France"
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "seendate": "20261205T134914Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Russia"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "seendate": "20261205T081036Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-      "seendate": "20261205T080158Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+      "seendate": "20261205T132416Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-      "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-      "seendate": "20261205T080021Z",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "seendate": "20261205T130134Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-      "title": "Massive fire engulfs St. Louis warehouse in US",
-      "seendate": "20261205T073148Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-      "seendate": "20261205T072413Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
-      "title": "FT journalists escalate row over order to return to office four days a week",
-      "seendate": "20261205T070020Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-      "seendate": "20261205T065957Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
-      "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
-      "seendate": "20261205T065950Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "France"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-      "title": "Trump picks Mike Waltz as next White House press secretary",
-      "seendate": "20261205T065750Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "seendate": "20261205T065702Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "title": "Meet the face behind a viral AI chatbot",
-      "seendate": "20261205T065625Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-      "seendate": "20261205T063358Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
-      "title": "The peril of affordability politics",
-      "seendate": "20261205T061632Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
-      "title": "Why Europe is struggling to contain the rise of the far right",
-      "seendate": "20261205T060825Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "seendate": "20261205T060538Z",
-      "domain": "bbc.co.uk",
       "sourcecountry": "China"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "seendate": "20261205T060251Z",
-      "domain": "bbc.co.uk",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+      "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+      "seendate": "20261205T125704Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
-      "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
-      "seendate": "20261205T060019Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "seendate": "20261205T125249Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
+      "sourcecountry": "Russia"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-      "seendate": "20261205T052855Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "seendate": "20261205T052510Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-      "title": "Trump mocks California county, renames forest after John Wayne",
-      "seendate": "20261205T050335Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-      "seendate": "20261205T050016Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Spain"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-      "title": "At least two Australians among miners taken hostage in Pakistan",
-      "seendate": "20261205T044618Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-      "seendate": "20261205T044238Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
-      "title": "Man in hospital after being shot by ICE officer in Texas",
-      "seendate": "20261205T043357Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-      "seendate": "20261205T042336Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-      "seendate": "20261205T041628Z",
+      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+      "seendate": "20261205T125014Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-      "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
-      "seendate": "20261205T034859Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+      "seendate": "20261205T124430Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "seendate": "20261205T034808Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+      "seendate": "20261205T123131Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Saudi Arabia"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "seendate": "20261205T034406Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
+      "url": "https://www.championnewspapers.com/online_features/health_and_wellness/article_6395e859-0a9f-5a76-86d7-3102b2f2911d.html",
+      "title": "Seeing the Benefits of an Eye Exam",
+      "seendate": "20261205T123000Z",
+      "domain": "championnewspapers.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://ottawacitizen.com/public-service/federal-government-spending-consultants/",
+      "title": "Dozens of federal organizations set to spend more on management consultants",
+      "seendate": "20261205T123000Z",
+      "domain": "ottawacitizen.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29577-finland-s-prison-population-nears-4-000-amid-overcrowding.html",
+      "title": "Finland prison population nears 4 , 000 amid overcrowding",
+      "seendate": "20261205T123000Z",
+      "domain": "helsinkitimes.com",
+      "sourcecountry": ""
     }
   ]
 }

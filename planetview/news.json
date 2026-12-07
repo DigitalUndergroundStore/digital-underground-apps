@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-06T17:47:12.737Z",
+  "updated": "2026-12-07T00:05:39.882Z",
   "articles": [
     {
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "seendate": "20261206T171809Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Italy"
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
+      "seendate": "20261206T235331Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "seendate": "20261206T171808Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Nigeria"
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "seendate": "20261206T234408Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "seendate": "20261206T164947Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "seendate": "20261206T233649Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "seendate": "20261206T164542Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "seendate": "20261206T164533Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-      "title": "Commission says Manchester City officials misled inquiry into club finances",
-      "seendate": "20261206T164323Z",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+      "seendate": "20261206T232836Z",
       "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "seendate": "20261206T232458Z",
+      "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "seendate": "20261206T231236Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+      "seendate": "20261206T230410Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+      "title": "I See Buildings Fall Like Lightning named best British independent film",
+      "seendate": "20261206T225741Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: What hurdles remain before a new Israeli government forms?",
+      "seendate": "20261206T225159Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "seendate": "20261206T224346Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "seendate": "20261206T223006Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "seendate": "20261206T221956Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "seendate": "20261206T220748Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "seendate": "20261206T220009Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
+      "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+      "seendate": "20261206T220007Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "seendate": "20261206T220006Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Belgium"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
       "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-      "seendate": "20261206T164222Z",
+      "seendate": "20261206T215143Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-      "title": "Iran’s ski resort where you can hit the slopes before work",
-      "seendate": "20261206T164045Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-      "seendate": "20261206T163509Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-      "title": "One killed, 28 wounded in Somalia clashes",
-      "seendate": "20261206T163145Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
-      "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says",
-      "seendate": "20261206T163001Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "seendate": "20261206T160849Z",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "seendate": "20261206T212727Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-      "title": "Jerusalem Daily: Eisenkot poised to announce government",
-      "seendate": "20261206T160646Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-      "seendate": "20261206T154909Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-      "seendate": "20261206T154050Z",
-      "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-      "seendate": "20261206T153918Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-      "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
-      "seendate": "20261206T153404Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
-      "title": "Australians honour Bondi victims one year since mass shooting",
-      "seendate": "20261206T152204Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "seendate": "20261206T211903Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt",
-      "title": "New York police search for man who punched one-year-old at Brooklyn mall",
-      "seendate": "20261206T151106Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
-      "title": "Mugabe’s Secret Genocide | True Crime Reports",
-      "seendate": "20261206T145349Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "seendate": "20261206T211708Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
-      "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
-      "seendate": "20261206T144602Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
-      "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-      "seendate": "20261206T143933Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-      "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
-      "seendate": "20261206T143505Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "seendate": "20261206T211416Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
-      "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
-      "seendate": "20261206T142241Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "seendate": "20261206T210738Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Brazil"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-      "title": "UK protesters demand more AI oversight",
-      "seendate": "20261206T141252Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+      "title": "Eisenkot announces new government in Israel",
+      "seendate": "20261206T210556Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "United Kingdom"
+      "sourcecountry": "Israel"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "seendate": "20261206T140835Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
-      "title": "Former envoy to Yemen says US should be more involved",
-      "seendate": "20261206T140359Z",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+      "title": "How Myanmar was finally held accountable for genocide",
+      "seendate": "20261206T202529Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "seendate": "20261206T140100Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "South Korea"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-      "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
-      "seendate": "20261206T140059Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-      "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
-      "seendate": "20261206T140058Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
-      "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
-      "seendate": "20261206T140058Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-      "seendate": "20261206T135654Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "seendate": "20261206T202416Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Italy"
+      "sourcecountry": "Saudi Arabia"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-      "seendate": "20261206T134049Z",
-      "domain": "aljazeera.com",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "seendate": "20261206T202017Z",
+      "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
-      "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
-      "seendate": "20261206T133006Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "seendate": "20261206T200004Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-      "title": "Tottenham Hotspur vs Arsenal LIVE – Premier League",
-      "seendate": "20261206T133000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+      "seendate": "20261206T195015Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "United Kingdom"
+      "sourcecountry": "Pakistan"
     },
     {
-      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-      "title": "Extending TV licence fee to streamers not comparable to poll tax, minister says",
-      "seendate": "20261206T132602Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "seendate": "20261206T132441Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "seendate": "20261206T194203Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "Australia"
+      "sourcecountry": "Colombia"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-      "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-      "seendate": "20261206T132216Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "seendate": "20261206T193735Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "seendate": "20261206T193409Z",
       "domain": "theguardian.com",
       "sourcecountry": "Israel"
     },
     {
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
-      "title": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
-      "seendate": "20261206T131947Z",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
+      "title": "Schumer’s victory: The Establishment Strikes Back",
+      "seendate": "20261206T193025Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "seendate": "20261206T192845Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
+      "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+      "seendate": "20261206T191044Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
-      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
-      "seendate": "20261206T130852Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "title": "Gambian president wins third term in tight election",
+      "seendate": "20261206T185333Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "seendate": "20261206T184824Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Indonesia"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "seendate": "20261206T183857Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "seendate": "20261206T183615Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "seendate": "20261206T182505Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+      "title": "Burnham to make decision on BBC funding within days, sources say",
+      "seendate": "20261206T181024Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
     }
   ]
 }

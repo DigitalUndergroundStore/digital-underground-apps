@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-07T21:43:18.036Z",
+  "updated": "2026-12-08T07:33:46.513Z",
   "articles": [
     {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-      "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-      "seendate": "20261207T213635Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/ice-infiltrated-activist-group-alex-pretti-audio",
-      "title": "ICE agent pretended to be outraged over killing of Alex Pretti to join activist group, audio reveals",
-      "seendate": "20261207T213308Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
+      "title": "More than 50 people a day caught ignoring red X signs on England’s smart motorways last year",
+      "seendate": "20261208T070053Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-      "title": "Teen, 17, charged with murder over killing of chef in New York subway",
-      "seendate": "20261207T211947Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "seendate": "20261208T070053Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+      "seendate": "20261208T065347Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "New Zealand"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "seendate": "20261208T065347Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "seendate": "20261208T065229Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+      "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+      "seendate": "20261208T065154Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+      "seendate": "20261208T064859Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "title": "Attacks on water systems are now a common feature of war",
+      "seendate": "20261208T064653Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "seendate": "20261208T063808Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "seendate": "20261208T063718Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+      "title": "Failed UN leadership is failing UN staff",
+      "seendate": "20261208T063548Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+      "title": "Messi to consider football future ‘year by year’ after difficult period",
+      "seendate": "20261208T062315Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Argentina"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
+      "seendate": "20261208T060231Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+      "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+      "seendate": "20261208T060051Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "seendate": "20261208T055315Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+      "title": "ICE officer kicked in head as their suspect escapes",
+      "seendate": "20261208T052957Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "seendate": "20261208T050856Z",
       "domain": "theguardian.com",
       "sourcecountry": "China"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "seendate": "20261207T211652Z",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "seendate": "20261208T050051Z",
       "domain": "theguardian.com",
-      "sourcecountry": "Australia"
+      "sourcecountry": "Saudi Arabia"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "seendate": "20261207T211630Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
+      "title": "More than half of asylum seekers in UK said to have been targeted by far right",
+      "seendate": "20261208T050051Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+      "seendate": "20261208T050050Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "France"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "seendate": "20261208T050020Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-      "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-      "seendate": "20261207T211402Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Italy"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "seendate": "20261207T211138Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-      "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-      "seendate": "20261207T210151Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "seendate": "20261207T205909Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
-      "title": "UK police probe packages sent to barracks, Ireland links suspected",
-      "seendate": "20261207T205740Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ireland"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
-      "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-      "seendate": "20261207T204743Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
-      "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
-      "seendate": "20261207T204134Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+      "seendate": "20261208T045941Z",
       "domain": "theguardian.com",
       "sourcecountry": "Australia"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-      "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-      "seendate": "20261207T203728Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
-      "title": "Mexico raises minimum wage by 10.5 percent for 2027",
-      "seendate": "20261207T202830Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Mexico"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
-      "title": "New York sues to block ICE from opening upstate detention center",
-      "seendate": "20261207T202751Z",
+      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "seendate": "20261208T044701Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United States"
+      "sourcecountry": "South Korea"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
-      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-      "seendate": "20261207T201746Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
-      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-      "seendate": "20261207T200733Z",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "seendate": "20261208T044357Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Pakistan"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "seendate": "20261207T200454Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+      "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
+      "seendate": "20261208T043239Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "seendate": "20261208T043237Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "title": "North Koreans told to use app to donate for warships",
+      "seendate": "20261208T041933Z",
       "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "seendate": "20261208T040812Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "China"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
-      "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
-      "seendate": "20261207T200114Z",
+      "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "seendate": "20261208T040016Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "sourcecountry": "Brazil"
     },
     {
-      "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-      "title": "Trial begins for US soldier in Maduro betting scandal",
-      "seendate": "20261207T200021Z",
+      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "seendate": "20261208T032632Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
-      "title": "Murderer swaps places with daughter to escape Belgian prison",
-      "seendate": "20261207T195559Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
-      "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-      "seendate": "20261207T195231Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ireland"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-      "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-      "seendate": "20261207T192227Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "France"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-      "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-      "seendate": "20261207T191638Z",
-      "domain": "theguardian.com",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "seendate": "20261208T032334Z",
+      "domain": "bbc.co.uk",
       "sourcecountry": "Ukraine"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
-      "title": "Dozens reported killed in second day of clashes in Somalia",
-      "seendate": "20261207T191329Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss",
-      "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
-      "seendate": "20261207T190829Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast",
-      "title": "Will Andy Burnham hand Thames Water over to customers? – podcast",
-      "seendate": "20261207T190038Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss",
-      "title": "What’s the endgame for Manchester City and the Premier League?",
-      "seendate": "20261207T183304Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
-      "title": "Accenture fires Americas CEO over undisclosed employee relationship",
-      "seendate": "20261207T183156Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "seendate": "20261207T183023Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Belgium"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
-      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
-      "seendate": "20261207T181848Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
-      "seendate": "20261207T181200Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss",
-      "title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
-      "seendate": "20261207T181009Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "seendate": "20261207T180842Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-      "seendate": "20261207T180721Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
-      "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
-      "seendate": "20261207T180204Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-      "seendate": "20261207T175013Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
-      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
-      "seendate": "20261207T175013Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
-      "seendate": "20261207T173327Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "France"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-      "seendate": "20261207T172204Z",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+      "seendate": "20261208T030306Z",
       "domain": "theguardian.com",
       "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
+      "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
+      "seendate": "20261208T030154Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "seendate": "20261208T025917Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Saudi Arabia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "seendate": "20261208T025136Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "title": "Australian police arrest citizen accused of spying for China",
+      "seendate": "20261208T022942Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "seendate": "20261208T022845Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "seendate": "20261208T021429Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "title": "The Nigerian girls filming their way back to school",
+      "seendate": "20261208T015211Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "seendate": "20261208T014435Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
     }
   ]
 }

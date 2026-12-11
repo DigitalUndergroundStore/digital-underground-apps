@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-10T08:11:47.329Z",
+  "updated": "2026-12-11T01:56:04.493Z",
   "articles": [
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "title": "Bunnings becomes latest Australian company hit by cyber-attack as Woolworths faces class action threat",
-      "seendate": "20261210T075943Z",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+      "seendate": "20261211T014455Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "seendate": "20261211T014445Z",
       "domain": "theguardian.com",
       "sourcecountry": "Australia"
     },
     {
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "seendate": "20261211T013251Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+      "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+      "seendate": "20261211T011948Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+      "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
+      "seendate": "20261211T003934Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+      "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+      "seendate": "20261211T003841Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "seendate": "20261211T001125Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+      "title": "Kenya’s femicide crisis: When home is no longer safe",
+      "seendate": "20261211T000514Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Kenya"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "seendate": "20261211T000141Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "seendate": "20261211T000000Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "seendate": "20261210T235609Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+      "title": "Raging floods deluge parts of northeast Afghanistan",
+      "seendate": "20261210T234720Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "seendate": "20261210T234353Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+      "title": "Trump awarded honorary FBI agent title despite felony convictions",
+      "seendate": "20261210T233932Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+      "seendate": "20261210T232537Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "seendate": "20261210T232148Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+      "seendate": "20261210T230706Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+      "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+      "seendate": "20261210T230450Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "seendate": "20261210T225510Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+      "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+      "seendate": "20261210T223431Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+      "title": "Why is the UK blocking visitor visas for Eritreans?",
+      "seendate": "20261210T221937Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "seendate": "20261210T221610Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "seendate": "20261210T220432Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Norway"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "seendate": "20261210T220247Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "seendate": "20261210T214443Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "seendate": "20261210T213658Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "seendate": "20261210T212328Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "seendate": "20261210T210834Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "seendate": "20261210T210553Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "France"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+      "title": "Sindarov beats Gukesh to become world chess champion",
+      "seendate": "20261210T204220Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "seendate": "20261210T202424Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "seendate": "20261210T202242Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "seendate": "20261210T202138Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "seendate": "20261210T072746Z",
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "seendate": "20261210T202105Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "Nigeria"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-      "title": "Storms claim more victims as they batter Gaza’s displaced population",
-      "seendate": "20261210T072554Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "seendate": "20261210T201300Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "France"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "seendate": "20261210T201234Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "seendate": "20261210T201228Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "seendate": "20261210T070652Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
-      "title": "Sadiq Khan launches pro-London campaign to challenge Trump’s disinformation",
-      "seendate": "20261210T070122Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
-      "title": "David Attenborough working on first children’s book ‘about the real world’",
-      "seendate": "20261210T070021Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
-      "title": "Salmon farms supplying UK supermarkets increase antibiotic use by 52%",
-      "seendate": "20261210T070021Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-      "title": "When Israeli raids in occupied West Bank homes kill",
-      "seendate": "20261210T065241Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
+      "title": "Palestinian teenager buried after Israel returns body held for a year",
+      "seendate": "20261210T200900Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Israel"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-      "title": "Cyberattacks against Australia’s retailers expand",
-      "seendate": "20261210T065032Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss",
+      "title": "UK considers extending BBC licence fee to streaming-only viewers",
+      "seendate": "20261210T200742Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
-      "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
-      "seendate": "20261210T064348Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Arab Emirates"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-      "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-      "seendate": "20261210T063953Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
-      "title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
-      "seendate": "20261210T062800Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Bangladesh"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
-      "title": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
-      "seendate": "20261210T062005Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "title": "Law firm flags class action over Woolworths breach as hacking crisis expands – as it happened",
-      "seendate": "20261210T061846Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "seendate": "20261210T060020Z",
-      "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "seendate": "20261210T060020Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Arab Emirates"
-    },
-    {
-      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-      "seendate": "20261210T060019Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-      "title": "Israeli who lost parents on October 7 holds government accountable",
-      "seendate": "20261210T055738Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
+      "title": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
+      "seendate": "20261210T200157Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "seendate": "20261210T054920Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-      "title": "Is Lebanon’s political system reaching breaking point?",
-      "seendate": "20261210T052444Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
-      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
-      "seendate": "20261210T051946Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
-      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-      "seendate": "20261210T050615Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-      "seendate": "20261210T050317Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-      "seendate": "20261210T050018Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Germany"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
-      "title": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter",
-      "seendate": "20261210T050018Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
-      "title": "First gas exploration licence in more than a decade approved by NSW government",
-      "seendate": "20261210T045241Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-      "title": "Colombia’s president says drone missed him but killed a woman",
-      "seendate": "20261210T040843Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Colombia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-      "seendate": "20261210T040708Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "seendate": "20261210T035952Z",
-      "domain": "bbc.co.uk",
       "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-      "seendate": "20261210T034256Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Saudi Arabia"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
-      "title": "Midwives attending homebirths win fight over insurance after government backdown",
-      "seendate": "20261210T032332Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "seendate": "20261210T030424Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – as it happened",
-      "seendate": "20261210T030115Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-      "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-      "seendate": "20261210T023628Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-      "seendate": "20261210T022122Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-      "seendate": "20261210T021131Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-      "title": "Ukraine, US and Europe weigh peace talks with Russia",
-      "seendate": "20261210T020553Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-      "seendate": "20261210T020056Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-      "seendate": "20261210T015653Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-      "seendate": "20261210T011611Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
     }
   ]
 }

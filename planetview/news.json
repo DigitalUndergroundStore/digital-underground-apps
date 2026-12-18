@@ -1,6 +1,195 @@
 {
-  "updated": "2026-12-17T23:00:22.250Z",
+  "updated": "2026-12-18T02:06:32.813Z",
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "seendate": "20261218T020210Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Egypt"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "seendate": "20261218T020152Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+      "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+      "seendate": "20261218T020054Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+      "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+      "seendate": "20261218T020036Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+      "seendate": "20261218T020003Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+      "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+      "seendate": "20261218T015002Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "seendate": "20261218T013424Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "seendate": "20261218T012851Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "seendate": "20261218T012038Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "seendate": "20261218T010140Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+      "seendate": "20261218T004403Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "seendate": "20261218T004248Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "seendate": "20261218T003448Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Spain"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "seendate": "20261218T003248Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "seendate": "20261218T002130Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "seendate": "20261218T001836Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "seendate": "20261218T001757Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "seendate": "20261218T000756Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Egypt"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "seendate": "20261218T000250Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "seendate": "20261218T000000Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "seendate": "20261217T235952Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "seendate": "20261217T235719Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+      "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+      "seendate": "20261217T234850Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "seendate": "20261217T232808Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "seendate": "20261217T232233Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+      "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "seendate": "20261217T225216Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "seendate": "20261217T225133Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
     {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
       "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
@@ -9,25 +198,11 @@
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-      "seendate": "20261217T223837Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
       "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
       "seendate": "20261217T223111Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "seendate": "20261217T222137Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
     },
     {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
@@ -58,25 +233,11 @@
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "seendate": "20261217T212029Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "China"
-    },
-    {
       "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
       "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
       "seendate": "20261217T211833Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-      "seendate": "20261217T211118Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
@@ -119,167 +280,6 @@
       "seendate": "20261217T202651Z",
       "domain": "aljazeera.com",
       "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-      "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-      "seendate": "20261217T202232Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-      "seendate": "20261217T202147Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-      "title": "Iranian FM visits western Africa to build trade and security relations",
-      "seendate": "20261217T202031Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-      "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-      "seendate": "20261217T201422Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-      "seendate": "20261217T201332Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-      "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-      "seendate": "20261217T201132Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-      "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-      "seendate": "20261217T201110Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Saudi Arabia"
-    },
-    {
-      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-      "seendate": "20261217T200131Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-      "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-      "seendate": "20261217T195347Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "title": "Iran attacks most tankers in single day since start of war",
-      "seendate": "20261217T194409Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-      "seendate": "20261217T193713Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-      "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
-      "seendate": "20261217T193124Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
-      "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-      "seendate": "20261217T192919Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-      "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-      "seendate": "20261217T192209Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "seendate": "20261217T192142Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
-      "title": "More people leaving US than arriving in reversal of historical immigration trend",
-      "seendate": "20261217T191909Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "seendate": "20261217T191608Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-      "seendate": "20261217T182815Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "seendate": "20261217T182609Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "seendate": "20261217T181715Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "seendate": "20261217T180944Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "seendate": "20261217T180728Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "seendate": "20261217T175254Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
     }
   ]
 }

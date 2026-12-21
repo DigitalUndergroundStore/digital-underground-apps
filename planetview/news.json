@@ -1,6 +1,202 @@
 {
-  "updated": "2026-12-20T20:41:01.803Z",
+  "updated": "2026-12-21T00:20:43.615Z",
   "articles": [
+    {
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+      "seendate": "20261221T000119Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "seendate": "20261220T234622Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "seendate": "20261220T233215Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "seendate": "20261220T233203Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "seendate": "20261220T233106Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "seendate": "20261220T230702Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "seendate": "20261220T222858Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "seendate": "20261220T221915Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "seendate": "20261220T211655Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "seendate": "20261220T204708Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "seendate": "20261220T204002Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "seendate": "20261220T202916Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "seendate": "20261220T201908Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "seendate": "20261220T200123Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "seendate": "20261220T195355Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "seendate": "20261220T195211Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "seendate": "20261220T193257Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "seendate": "20261220T192432Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "seendate": "20261220T190932Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "seendate": "20261220T190728Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "seendate": "20261220T183744Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "France"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "seendate": "20261220T183317Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "seendate": "20261220T182529Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+      "seendate": "20261220T181358Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "seendate": "20261220T180955Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Chile"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "seendate": "20261220T175708Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "seendate": "20261220T175517Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "seendate": "20261220T174607Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
     {
       "url": "https://www.bloggingtheboys.com/dallas-cowboys-analysis/230812/brian-schottenheimer-dak-prescott-rams-game-run-pass",
       "title": "Dallas Cowboys need Brian Schottenheimer to let Dak cook at Rams",
@@ -83,202 +279,6 @@
       "title": "Trump : Election fraud and foreign interference report submitted , to be  declassified at the appropriate time",
       "seendate": "20261220T174500Z",
       "domain": "oann.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
-      "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
-      "seendate": "20261220T174500Z",
-      "domain": "magnoliareporter.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
-      "title": "No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
-      "seendate": "20261220T174500Z",
-      "domain": "businesstoday.in",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.ghanamma.com/2026/12/20/cdd-ghana-finds-gaps-in-political-parties-audited-accounts-and-wants-a-financing-law-264/",
-      "title": "CDD - Ghana finds gaps in political partie audited accounts and wants a financing law – Ghanamma . com",
-      "seendate": "20261220T174500Z",
-      "domain": "ghanamma.com",
-      "sourcecountry": "Ghana"
-    },
-    {
-      "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
-      "title": "JK Tyre big ₹6 , 000 crore bet : Production capacity to rise 25 % as EV and export plans take shape",
-      "seendate": "20261220T174500Z",
-      "domain": "livemint.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
-      "title": "At major Beirut rally , Hezbollah chief says protest movement has  no limits",
-      "seendate": "20261220T174500Z",
-      "domain": "al-monitor.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.ghanamma.com/2026/12/20/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-493/",
-      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
-      "seendate": "20261220T174500Z",
-      "domain": "ghanamma.com",
-      "sourcecountry": "Ghana"
-    },
-    {
-      "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government/",
-      "title": "Israeli PM condemns violence at mass protest against his government",
-      "seendate": "20261220T174500Z",
-      "domain": "ludlowadvertiser.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.coloradohometownweekly.com/2026/12/20/investments-not-needed/",
-      "title": "5 investments you dont really need",
-      "seendate": "20261220T174500Z",
-      "domain": "coloradohometownweekly.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://aa.com.tr/en/middle-east/latin-patriarch-of-jerusalem-leads-pre-christmas-mass-in-gaza/4165240",
-      "title": "Latin Patriarch of Jerusalem leads pre - Christmas Mass in Gaza",
-      "seendate": "20261220T174500Z",
-      "domain": "aa.com.tr",
-      "sourcecountry": "Turkey"
-    },
-    {
-      "url": "https://allhiphop.com/news/nick-cannon-aspen-ski-trip-hospital-stay/",
-      "title": "Nick Cannon Reveals Seven Days In The Hospital After Aspen Ski Trip",
-      "seendate": "20261220T174500Z",
-      "domain": "allhiphop.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://allhiphop.com/news/drake-bad-bunny-dembow-lawsuit-sample-deadline/",
-      "title": "Drake & Bad Bunny Lawyers Propose March Deadline In Dembow Lawsuit",
-      "seendate": "20261220T174500Z",
-      "domain": "allhiphop.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.armidaleexpress.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening/",
-      "title": "Treaty protest to overshadow parliament opening",
-      "seendate": "20261220T174500Z",
-      "domain": "armidaleexpress.com.au",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.wsbradio.com/news/world/rebels-seize-town/TZI7R3YIKM2O5LEHWZZSUHACUM/",
-      "title": "Rebels allied with ex - President Kabila seize Sange town in eastern Congo",
-      "seendate": "20261220T174500Z",
-      "domain": "wsbradio.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70433057-ascp-applauds-inclusion-of-pharmacist-provider-status-in-year-end-healthcare-package-200.htm",
-      "title": "ASCP Applauds Inclusion of Pharmacist Provider Status in Year - End Healthcare Package",
-      "seendate": "20261220T174500Z",
-      "domain": "finanznachrichten.de",
-      "sourcecountry": "Germany"
-    },
-    {
-      "url": "https://www.luxurytravelmagazine.com/news-articles/ibiza-beyond-the-clubs-where-to-find-the-islands-quiet-luxury",
-      "title": "Ibiza Beyond the Clubs : Where to Find the Island Quiet Luxury",
-      "seendate": "20261220T174500Z",
-      "domain": "luxurytravelmagazine.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.leaderlive.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king/",
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "seendate": "20261220T174500Z",
-      "domain": "leaderlive.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.dailymail.com/tvshowbiz/article-16383825/Eamonn-Holmes-girlfriend-Katie-Alexander-coffee-run-secretly-proposed-perfect-ring.html",
-      "title": "Eamonn Holme girlfriend Katie Alexander heads out on coffee run as it revealed late TV star had secretly proposed and was planning on giving her  the perfect ring",
-      "seendate": "20261220T174500Z",
-      "domain": "dailymail.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-      "seendate": "20261220T174500Z",
-      "domain": "freemalaysiatoday.com",
-      "sourcecountry": "Malaysia"
-    },
-    {
-      "url": "https://www.bramptonguardian.com/opinion/columnists/frozen-juice-comparison-shopping-ontario/article_3f551eb0-4c38-502a-b850-740a5446a7c5.html",
-      "title": "Old Orchard limeade vs . Minute Maid : Which tastes better ?",
-      "seendate": "20261220T174500Z",
-      "domain": "bramptonguardian.com",
-      "sourcecountry": "Canada"
-    },
-    {
-      "url": "https://www.bramptonguardian.com/news/rise-brampton-hospital-fundraiser/article_ad9a86a0-c09b-5594-b55f-9bec4897f1bf.html",
-      "title": "Brampton youth group fundraising for 2nd hospital Dec . 21 - 23",
-      "seendate": "20261220T174500Z",
-      "domain": "bramptonguardian.com",
-      "sourcecountry": "Canada"
-    },
-    {
-      "url": "https://gazette.com/2026/12/20/masses-expected-to-flock-to-hear-messages-of-peace-joy-love-and-hope/",
-      "title": "Christmas church services in Colorado Springs focus on peace , joy , love , hope",
-      "seendate": "20261220T174500Z",
-      "domain": "gazette.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.pr-inside.com/oi-deadline-alert-levi-korsinsky-reminds-o-i-glass-inc-oi-investors-r5255501.htm",
-      "title": "OI Deadline Alert : Levi & Korsinsky Reminds O - I Glass , Inc . ( OI ) Investors ...",
-      "seendate": "20261220T174500Z",
-      "domain": "pr-inside.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "seendate": "20261220T174500Z",
-      "domain": "dailyadvance.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.dudleynews.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king/",
-      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
-      "seendate": "20261220T174500Z",
-      "domain": "dudleynews.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://screenrant.com/best-selling-manga-2026/",
-      "title": "10 Bestselling Manga Of 2026",
-      "seendate": "20261220T174500Z",
-      "domain": "screenrant.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.ghanamma.com/2026/12/20/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-468/",
-      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
-      "seendate": "20261220T174500Z",
-      "domain": "ghanamma.com",
-      "sourcecountry": "Ghana"
-    },
-    {
-      "url": "https://www.kaok.com/2026/12/20/shakira-expands-her-educational-mission-with-plans-for-33-schools-in-colombia/",
-      "title": "Shakira Expands Her Educational Mission With Plans for 33 Schools in Colombia",
-      "seendate": "20261220T174500Z",
-      "domain": "kaok.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.fox7austin.com/news/do-people-actually-need-more-rest-winter-sleep-doctors-weigh",
-      "title": "Do people actually need more rest in the winter ? Sleep doctors weigh in",
-      "seendate": "20261220T174500Z",
-      "domain": "fox7austin.com",
       "sourcecountry": "United States"
     }
   ]

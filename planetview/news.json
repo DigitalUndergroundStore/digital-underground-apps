@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-23T03:35:42.910Z",
+  "updated": "2026-12-23T10:50:39.114Z",
   "articles": [
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-      "title": "Plane’s dicey landing in Las Vegas",
-      "seendate": "20261223T031049Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "title": "Israeli attacks kill at least four people in Gaza",
+      "seendate": "20261223T103905Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "sourcecountry": "Israel"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "seendate": "20261223T025549Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "seendate": "20261223T025523Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "seendate": "20261223T025006Z",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+      "seendate": "20261223T103403Z",
       "domain": "theguardian.com",
-      "sourcecountry": "Australia"
+      "sourcecountry": "Ireland"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "seendate": "20261223T021244Z",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "seendate": "20261223T103022Z",
       "domain": "theguardian.com",
-      "sourcecountry": "Australia"
+      "sourcecountry": "China"
     },
     {
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "seendate": "20261223T020709Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "seendate": "20261223T102745Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+      "seendate": "20261223T102658Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "seendate": "20261223T102324Z",
       "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
-      "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
-      "seendate": "20261223T020019Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "seendate": "20261223T014945Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-      "title": "Anti-Eisenkot government protests in Israel",
-      "seendate": "20261223T014847Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "seendate": "20261223T012045Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "seendate": "20261223T010842Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "seendate": "20261223T010835Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "seendate": "20261223T101538Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
+      "sourcecountry": "Ukraine"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-      "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-      "seendate": "20261223T010754Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-      "seendate": "20261223T005926Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "seendate": "20261223T005738Z",
-      "domain": "theguardian.com",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "seendate": "20261223T100728Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "Israel"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "seendate": "20261223T005517Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "seendate": "20261223T100654Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "seendate": "20261223T100328Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-      "title": "SpaceX completes historic double-catch of orbital rocket",
-      "seendate": "20261223T004726Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "title": "Chile charges Anglo American executives over copper mine river spill",
-      "seendate": "20261223T004434Z",
+      "url": "https://www.theguardian.com/media/2026/dec/23/lucy-beaumont-channel-4-alternative-christmas-message-david-walliams",
+      "title": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
+      "seendate": "20261223T094215Z",
       "domain": "theguardian.com",
-      "sourcecountry": "Chile"
+      "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-      "seendate": "20261223T003328Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
-      "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
-      "seendate": "20261223T003310Z",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "seendate": "20261223T094101Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United States"
+      "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "seendate": "20261223T001825Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "seendate": "20261223T093419Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Kenya"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "seendate": "20261223T092223Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Ukraine"
     },
     {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
-      "seendate": "20261223T001409Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-      "seendate": "20261223T000000Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "seendate": "20261223T091130Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-      "seendate": "20261222T230015Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "seendate": "20261222T225517Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-      "seendate": "20261222T225259Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "seendate": "20261222T223631Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Saudi Arabia"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-      "seendate": "20261222T223256Z",
+      "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
+      "title": "Plan to close a women’s prison in England shelved as recalls surge",
+      "seendate": "20261223T090030Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "title": "Crane falls onto six-storey apartment building in Istanbul",
-      "seendate": "20261222T221706Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Turkey"
+      "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
+      "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
+      "seendate": "20261223T090029Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "seendate": "20261222T221703Z",
-      "domain": "bbc.co.uk",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
+      "title": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
+      "seendate": "20261223T090029Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "seendate": "20261223T084243Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "seendate": "20261222T221339Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "seendate": "20261223T083321Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Mexico"
+      "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "seendate": "20261222T220612Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "France"
+      "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "seendate": "20261223T082844Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "New Zealand"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "seendate": "20261222T213426Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "seendate": "20261223T080426Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "seendate": "20261223T080346Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+      "seendate": "20261223T075534Z",
       "domain": "aljazeera.com",
-      "sourcecountry": "Argentina"
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "seendate": "20261223T075525Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
     },
     {
       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-      "seendate": "20261222T213345Z",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "seendate": "20261223T074901Z",
       "domain": "theguardian.com",
       "sourcecountry": "Russia"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "seendate": "20261222T213203Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "seendate": "20261223T072319Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "title": "Pakistan launches deadly air raids on Afghanistan",
+      "seendate": "20261223T070553Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "seendate": "20261223T064952Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+      "title": "Mexican fisherman says SpaceX is hurting his catch",
+      "seendate": "20261223T064304Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+      "seendate": "20261223T064229Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+      "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+      "seendate": "20261223T061809Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "seendate": "20261223T061528Z",
       "domain": "bbc.co.uk",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+      "title": "Why ancient Greece and Rome still matter to the European far right",
+      "seendate": "20261223T061447Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Italy"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+      "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+      "seendate": "20261223T060712Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "seendate": "20261223T060025Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "seendate": "20261223T053208Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "seendate": "20261223T051458Z",
+      "domain": "aljazeera.com",
       "sourcecountry": "Ukraine"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "seendate": "20261222T213152Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "seendate": "20261223T051259Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Japan"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-      "title": "Are Hezbollah protests an existential fight?",
-      "seendate": "20261222T212619Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "seendate": "20261223T045418Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "seendate": "20261222T212146Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-      "seendate": "20261222T211902Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Egypt"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "seendate": "20261222T210930Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
     }
   ]
 }

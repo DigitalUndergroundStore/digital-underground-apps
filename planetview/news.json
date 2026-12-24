@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-24T03:08:53.869Z",
+  "updated": "2026-12-24T10:52:11.446Z",
   "articles": [
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-      "title": "Can West Africa stay economically united after the Sahel split?",
-      "seendate": "20261224T023344Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "seendate": "20261224T021017Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "seendate": "20261224T020038Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "seendate": "20261224T014612Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "seendate": "20261224T011241Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "seendate": "20261224T010700Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-      "seendate": "20261224T005648Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+      "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+      "seendate": "20261224T104157Z",
       "domain": "theguardian.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "seendate": "20261224T004039Z",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+      "seendate": "20261224T103720Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+      "title": "It should be easier for women to have more babies, says minister – UK politics live",
+      "seendate": "20261224T103243Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+      "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
+      "seendate": "20261224T101041Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "seendate": "20261224T101038Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+      "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+      "seendate": "20261224T100002Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+      "title": "Holiday travellers face delays as storms sweep across US",
+      "seendate": "20261224T095933Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+      "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+      "seendate": "20261224T095517Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+      "seendate": "20261224T092638Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "seendate": "20261224T085740Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
-      "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-      "seendate": "20261224T004001Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "seendate": "20261224T085031Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "title": "Suicide attack kills several at funeral in Pakistan",
+      "seendate": "20261224T084650Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "seendate": "20261224T084403Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "seendate": "20261224T082513Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "seendate": "20261224T082259Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "title": "South Korean students protest against chief justice’s impeachment",
+      "seendate": "20261224T080724Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "South Korea"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+      "title": "The Arab world must tame the panther of identity",
+      "seendate": "20261224T080435Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "seendate": "20261224T075550Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "seendate": "20261224T074627Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+      "seendate": "20261224T074107Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+      "seendate": "20261224T073327Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "seendate": "20261224T071341Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Malaysia"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+      "seendate": "20261224T065934Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+      "title": "Chilean police clash with protestors over copper mine spill",
+      "seendate": "20261224T065516Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Chile"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "title": "Why I find little comfort in the Christmas truce in Ukraine",
+      "seendate": "20261224T064627Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "seendate": "20261224T062952Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+      "seendate": "20261224T061725Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "seendate": "20261224T060054Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "seendate": "20261224T054504Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+      "seendate": "20261224T053210Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "seendate": "20261224T052114Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "seendate": "20261224T050256Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
+      "seendate": "20261224T045633Z",
       "domain": "theguardian.com",
       "sourcecountry": "Australia"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "title": "US and China agree to extend trade truce by six months",
-      "seendate": "20261224T003929Z",
+      "seendate": "20261224T045047Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "China"
     },
     {
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "title": "US and China extend trade truce by 6 months, Trump administration says",
-      "seendate": "20261224T003020Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-      "seendate": "20261224T000146Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-      "seendate": "20261224T000120Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Malaysia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "seendate": "20261224T000000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "seendate": "20261224T043640Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Saudi Arabia"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-      "title": "Three people killed after warehouse under construction in Texas collapses",
-      "seendate": "20261223T235622Z",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "seendate": "20261224T041718Z",
       "domain": "theguardian.com",
-      "sourcecountry": "United States"
+      "sourcecountry": "Singapore"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "seendate": "20261223T235402Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "seendate": "20261224T040639Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
+      "sourcecountry": "Singapore"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "seendate": "20261223T233715Z",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "seendate": "20261224T034657Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "seendate": "20261223T233616Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+      "title": "Trump signs $1.4 trillion farm bill into law",
+      "seendate": "20261224T034341Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "seendate": "20261223T232327Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-      "seendate": "20261223T230824Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "seendate": "20261223T230052Z",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "seendate": "20261224T033818Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "Japan"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "seendate": "20261223T230048Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Bangladesh"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "seendate": "20261223T225443Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-      "title": "US and China agree to extend trade truce for another six months",
-      "seendate": "20261223T224812Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "seendate": "20261223T224632Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-      "seendate": "20261223T223254Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Chile"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-      "title": "Ohio governor calls for sweeping changes to child protection services",
-      "seendate": "20261223T222320Z",
-      "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "seendate": "20261223T221205Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-      "seendate": "20261223T215424Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-      "seendate": "20261223T214648Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-      "title": "South Korean students protest ousting of Supreme Court chief justice",
-      "seendate": "20261223T214340Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "South Korea"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-      "title": "International force to deploy to Gaza by February: Board of Peace official",
-      "seendate": "20261223T214313Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "seendate": "20261223T213445Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-      "title": "Beirut port blast: Are victims’ families closer to justice?",
-      "seendate": "20261223T213330Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "seendate": "20261223T213327Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "seendate": "20261223T213201Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "seendate": "20261223T205541Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "seendate": "20261223T204507Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "seendate": "20261223T204249Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Russia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "title": "Is Iran’s influence in the Middle East waning?",
-      "seendate": "20261223T202935Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
     }
   ]
 }

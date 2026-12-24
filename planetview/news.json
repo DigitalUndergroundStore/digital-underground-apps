@@ -1,285 +1,285 @@
 {
-  "updated": "2026-12-24T10:52:11.446Z",
+  "updated": "2026-12-24T17:38:42.883Z",
   "articles": [
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
-      "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
-      "seendate": "20261224T104157Z",
-      "domain": "theguardian.com",
+      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26845913.number-flu-patients-hospital-falls-nhs-still-faces-significant-demand/",
+      "title": "Number of flu patients in hospital falls but NHS still faces significant demand",
+      "seendate": "20261224T164500Z",
+      "domain": "eastlondonadvertiser.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/stores-open-closed-christmas-day/",
+      "title": "Here what stores are open , and which are closed , on Christmas Day",
+      "seendate": "20261224T164500Z",
+      "domain": "coloradohometownweekly.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "seendate": "20261224T103720Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-      "title": "It should be easier for women to have more babies, says minister – UK politics live",
-      "seendate": "20261224T103243Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
-      "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
-      "seendate": "20261224T101041Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "seendate": "20261224T101038Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Russia"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-      "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-      "seendate": "20261224T100002Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-      "title": "Holiday travellers face delays as storms sweep across US",
-      "seendate": "20261224T095933Z",
-      "domain": "aljazeera.com",
+      "url": "https://www.ncregister.com/news/house-democrats-confirm-plans-to-promote-abortion-bills-in-first-100-days",
+      "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
+      "seendate": "20261224T164500Z",
+      "domain": "ncregister.com",
       "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-      "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-      "seendate": "20261224T095517Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Russia"
+      "url": "https://www.northumberlandnews.com/news/critical-step-cleared-toward-construction-of-new-hospital/article_2bfb0b6e-bf11-53bf-b8a9-94c3b17ea11d.html",
+      "title": "Critical step cleared toward construction of new hospital",
+      "seendate": "20261224T164500Z",
+      "domain": "northumberlandnews.com",
+      "sourcecountry": "Canada"
     },
     {
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-      "seendate": "20261224T092638Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "seendate": "20261224T085740Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "seendate": "20261224T085031Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-      "title": "Suicide attack kills several at funeral in Pakistan",
-      "seendate": "20261224T084650Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "seendate": "20261224T084403Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-      "seendate": "20261224T082513Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "seendate": "20261224T082259Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-      "title": "South Korean students protest against chief justice’s impeachment",
-      "seendate": "20261224T080724Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "South Korea"
-    },
-    {
-      "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-      "title": "The Arab world must tame the panther of identity",
-      "seendate": "20261224T080435Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-      "seendate": "20261224T075550Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "title": "Can India challenge China’s manufacturing dominance?",
-      "seendate": "20261224T074627Z",
-      "domain": "aljazeera.com",
+      "url": "http://www.indiagazette.com/news/279523077/uttarakhand-cm-dhami-inaugurates-lays-foundation-stones-for-17-projects-worth-rs-98416-crore-in-paui-garhwal",
+      "title": "Uttarakhand CM Dhami inaugurates , lays foundation stones for 17 projects worth Rs 984 . 16 crore in Paui Garhwal",
+      "seendate": "20261224T164500Z",
+      "domain": "indiagazette.com",
       "sourcecountry": "India"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
-      "seendate": "20261224T074107Z",
-      "domain": "aljazeera.com",
+      "url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+      "title": "Does Anybody Actually Go to the ER on Christmas ? Here What the Numbers Say .",
+      "seendate": "20261224T164500Z",
+      "domain": "vice.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox9.com/weather/minnesota-weather-forecast-dec-24-2026",
+      "title": "Minnesota weather : Blowing and drifting snow Thursday , milder Christmas Day",
+      "seendate": "20261224T164500Z",
+      "domain": "fox9.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.nbcwashington.com/holidays/christmas-day-in-south-florida-2026-whats-open-and-closed/4199859/",
+      "title": "Christmas Day 2026 : What open and closed",
+      "seendate": "20261224T164500Z",
+      "domain": "nbcwashington.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.standard-freeholder.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+      "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+      "seendate": "20261224T164500Z",
+      "domain": "standard-freeholder.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.ghanamma.com/2026/12/24/chache-women-acquire-skills-to-process-local-resources-into-marketable-products/",
+      "title": "Chache women acquire skills to process local resources into marketable products – Ghanamma . com",
+      "seendate": "20261224T164500Z",
+      "domain": "ghanamma.com",
+      "sourcecountry": "Ghana"
+    },
+    {
+      "url": "http://www.parisguardian.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
+      "title": "Gujarat CM Bhupendra Patel inaugurates Industrial Expo - 2026",
+      "seendate": "20261224T164500Z",
+      "domain": "parisguardian.com",
+      "sourcecountry": "France"
+    },
+    {
+      "url": "https://www.centralwesterndaily.com.au/story/9414038/us-and-china-announce-six-month-trade-truce-extension/",
+      "title": "US and China announce six - month trade truce extension",
+      "seendate": "20261224T164500Z",
+      "domain": "centralwesterndaily.com.au",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "seendate": "20261224T164500Z",
+      "domain": "jdnews.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1853254.html",
+      "title": "SEBI proposes automated trading curbs for all UPSI events to tighten insider trading norms",
+      "seendate": "20261224T164500Z",
+      "domain": "prokerala.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://cdispatch.com/opinions/letter-corps-is-following-sound-science-on-mississippi-river-dredging/",
+      "title": "Letter : Corps is following sound science on Mississippi River dredging",
+      "seendate": "20261224T164500Z",
+      "domain": "cdispatch.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/bilawal-backs-devolution-by-consensus-links-new-provinces-to-provincial-resolutions",
+      "title": "Bilawal backs devolution by consensus , links new provinces",
+      "seendate": "20261224T164500Z",
+      "domain": "pakistantoday.com.pk",
       "sourcecountry": "Pakistan"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-      "seendate": "20261224T073327Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "url": "https://www.dailynorseman.com/minnesota-vikings-analysis/103244/week-15-observations-still-the-same-minnesota-vikings",
+      "title": "Week 15 Observations : Still the Same",
+      "seendate": "20261224T164500Z",
+      "domain": "dailynorseman.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
-      "seendate": "20261224T071341Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Malaysia"
+      "url": "https://thefrontierpost.com/drone-attack-kills-12-in-sudans-darfur-medical-source/",
+      "title": "Drone attack kills 12 in Sudan Darfur : medical source – The Frontier Post",
+      "seendate": "20261224T164500Z",
+      "domain": "thefrontierpost.com",
+      "sourcecountry": "Pakistan"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-      "seendate": "20261224T065934Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
+      "url": "https://evanstonnow.com/i-got-the-runaround-and-the-brushoff/",
+      "title": "City ignores condemned tree , leaves driver with bill",
+      "seendate": "20261224T164500Z",
+      "domain": "evanstonnow.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-      "title": "Chilean police clash with protestors over copper mine spill",
-      "seendate": "20261224T065516Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Chile"
+      "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+      "title": "Food price spikes to stoke inflation",
+      "seendate": "20261224T164500Z",
+      "domain": "philstar.com",
+      "sourcecountry": "Philippines"
     },
     {
-      "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-      "title": "Why I find little comfort in the Christmas truce in Ukraine",
-      "seendate": "20261224T064627Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
+      "url": "https://www.wellandtribune.ca/news/canada/waskada-grain-elevator-rubble-removed/article_81578a04-ba23-596d-814b-e30ebd4c9de7.html",
+      "title": "Waskada grain elevator rubble removed",
+      "seendate": "20261224T164500Z",
+      "domain": "wellandtribune.ca",
+      "sourcecountry": "Canada"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "seendate": "20261224T062952Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "url": "https://rewind943.com/news/030030-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+      "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+      "seendate": "20261224T164500Z",
+      "domain": "rewind943.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-      "seendate": "20261224T061725Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+      "title": "China urges US to uphold stable economic , trade ties",
+      "seendate": "20261224T164500Z",
+      "domain": "pakistantoday.com.pk",
+      "sourcecountry": "Pakistan"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "seendate": "20261224T060054Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
+      "url": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "seendate": "20261224T164500Z",
+      "domain": "parisguardian.com",
+      "sourcecountry": "France"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "seendate": "20261224T054504Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
+      "url": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large",
+      "title": "Brooklyn man subway death ruled homicide , 11th transit killing this year",
+      "seendate": "20261224T164500Z",
+      "domain": "foxnews.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-      "seendate": "20261224T053210Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
+      "url": "http://www.calcuttanews.net/news/279523076/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading",
+      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "seendate": "20261224T164500Z",
+      "domain": "calcuttanews.net",
+      "sourcecountry": "India"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "seendate": "20261224T052114Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "seendate": "20261224T050256Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
-      "seendate": "20261224T045633Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "title": "US and China agree to extend trade truce by six months",
-      "seendate": "20261224T045047Z",
-      "domain": "bbc.co.uk",
+      "url": "https://carnewschina.com/2026/12/24/xpeng-shares-jump-13-23-in-hong-kong-after-report-of-turing-chip-unit-spin-off/",
+      "title": "Xpeng shares jump 13 . 23 % in Hong Kong after report of Turing chip unit spin - off",
+      "seendate": "20261224T164500Z",
+      "domain": "carnewschina.com",
       "sourcecountry": "China"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "seendate": "20261224T043640Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Saudi Arabia"
+      "url": "https://twitchy.com/samj/2026/12/24/dsa-turning-on-mamdani-n2435708",
+      "title": "Trouble in COMMIE - VILLE ?! HA ! Mamdani Actually Does ONE Sane Thing and the DSA Completely FLIPS OUT",
+      "seendate": "20261224T164500Z",
+      "domain": "twitchy.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "seendate": "20261224T041718Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Singapore"
+      "url": "https://www.kcci.com/article/iowa-weather-slick-travel-continues-breezy-cold-conditions/74788700",
+      "title": "Des Moines weather : Slick travel continues with breezy and cold conditions",
+      "seendate": "20261224T164500Z",
+      "domain": "kcci.com",
+      "sourcecountry": "United States"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "seendate": "20261224T040639Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Singapore"
+      "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155",
+      "title": "What to Know About Trump Meeting With Israel Eisenkot",
+      "seendate": "20261224T164500Z",
+      "domain": "deccanchronicle.com",
+      "sourcecountry": "India"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "seendate": "20261224T034657Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "url": "https://www.trend.az/azerbaijan/4261182.html",
+      "title": "Azerbaijan - China trade turnover rises 1 . 3 % to over $4B in eleven months",
+      "seendate": "20261224T164500Z",
+      "domain": "trend.az",
+      "sourcecountry": "Azerbaijan"
     },
     {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-      "title": "Trump signs $1.4 trillion farm bill into law",
-      "seendate": "20261224T034341Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
+      "url": "https://www.prokerala.com/news/articles/a1853246.html",
+      "title": "Bhumihar community holds mahapanchayat over triple murder case in Bihar Vaishali , demands immediate action against accused",
+      "seendate": "20261224T164500Z",
+      "domain": "prokerala.com",
+      "sourcecountry": "India"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "seendate": "20261224T033818Z",
-      "domain": "bbc.co.uk",
+      "url": "https://www.leighjournal.co.uk/news/national/26845913.number-flu-patients-hospital-falls-nhs-still-faces-significant-demand/",
+      "title": "Number of flu patients in hospital falls but NHS still faces significant demand",
+      "seendate": "20261224T164500Z",
+      "domain": "leighjournal.co.uk",
       "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://powertalk967.iheart.com/content/2026-12-24-buccaneers-irving-deletes-retirement-post/",
+      "title": "Buccaneer Irving Deletes Retirement Post",
+      "seendate": "20261224T164500Z",
+      "domain": "powertalk967.iheart.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.pinstripealley.com/yankees-roster/217393/yankees-free-agent-target-jp-crawford-rumors-shortstop-mariners-third-base-stopgap-ryan-mcmahon-anthony-volpe",
+      "title": "Yankees may consider J . P . Crawford as short - term Band - Aid at third base",
+      "seendate": "20261224T164500Z",
+      "domain": "pinstripealley.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://twitchy.com/samj/2026/12/24/fishbacks-little-secret-wont-be-popular-with-his-groyper-crowd-n2435704",
+      "title": "Self - Proclaimed Groyper James Fishback Takes Swipe at Usha Vance , Forgets About His OWN Family Tree",
+      "seendate": "20261224T164500Z",
+      "domain": "twitchy.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://wdbr.com/news/030030-christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+      "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+      "seendate": "20261224T164500Z",
+      "domain": "wdbr.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://kxic.iheart.com/content/2026-12-24-florida-judge-dismisses-lawsuit-over-trump-library/",
+      "title": "Florida Judge Dismisses Lawsuit Over Trump Library | Sports Radio 800 KXIC",
+      "seendate": "20261224T164500Z",
+      "domain": "kxic.iheart.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.springfieldnewssun.com/lifestyles/springfield-mourns-passing-of-local-performing-arts-supporter-tim-rowe/article_7d66b0e4-86e4-5739-a76f-9547066ed47c.html",
+      "title": "Springfield mourns passing of local performing arts supporter Tim Rowe",
+      "seendate": "20261224T164500Z",
+      "domain": "springfieldnewssun.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.fox9.com/news/minnesota-winter-storm-crash-numbers-dec-24-2026",
+      "title": "Minnesota weather : Over 400 crashes , 290 vehicles off roads through Thursday morning",
+      "seendate": "20261224T164500Z",
+      "domain": "fox9.com",
+      "sourcecountry": "United States"
     }
   ]
 }

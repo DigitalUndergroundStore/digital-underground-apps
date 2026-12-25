@@ -1,33 +1,271 @@
 {
-  "updated": "2026-12-25T02:58:56.052Z",
+  "updated": "2026-12-25T10:14:57.180Z",
   "articles": [
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "seendate": "20261225T024310Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-      "seendate": "20261225T023700Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-      "seendate": "20261225T023055Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "seendate": "20261225T100412Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-      "title": "Can Libya overcome its divisions and build a unified army?",
-      "seendate": "20261225T023016Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "seendate": "20261225T095725Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "title": "Israeli army probe finds it killed its own soldier in Gaza",
+      "seendate": "20261225T095406Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "seendate": "20261225T094558Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+      "title": "The language of Jesus, on the lips of Syria’s children",
+      "seendate": "20261225T092842Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "title": "Syrians celebrate Christmas amid instability",
+      "seendate": "20261225T090052Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "seendate": "20261225T085451Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "seendate": "20261225T085057Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "seendate": "20261225T084921Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "title": "A Christmas of grief for Venezuela families six months after earthquake",
+      "seendate": "20261225T084624Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "seendate": "20261225T081501Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Argentina"
+    },
+    {
+      "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+      "title": "Christmas is becoming a luxury for too many Africans",
+      "seendate": "20261225T080618Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "seendate": "20261225T080047Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Italy"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "seendate": "20261225T080047Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "seendate": "20261225T074758Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Japan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "seendate": "20261225T072631Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "seendate": "20261225T071128Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "seendate": "20261225T065502Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "seendate": "20261225T064754Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+      "title": "Iraq’s prime minister says army to be deployed across country",
+      "seendate": "20261225T064004Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "seendate": "20261225T063703Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "New Zealand"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+      "title": "Moment building collapses in Egypt’s Assiut governorate",
+      "seendate": "20261225T061718Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Egypt"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "seendate": "20261225T060045Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "seendate": "20261225T060044Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "seendate": "20261225T055539Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "United Arab Emirates"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "seendate": "20261225T054758Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "seendate": "20261225T052855Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "seendate": "20261225T052413Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "seendate": "20261225T050046Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "seendate": "20261225T050045Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "seendate": "20261225T050043Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "seendate": "20261225T045844Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "seendate": "20261225T045242Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "seendate": "20261225T042351Z",
       "domain": "aljazeera.com",
       "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "seendate": "20261225T041629Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "seendate": "20261225T041530Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "seendate": "20261225T035801Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "seendate": "20261225T025932Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Russia"
     },
     {
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
@@ -38,248 +276,10 @@
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "seendate": "20261225T012115Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "Canada"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-      "seendate": "20261225T011907Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "seendate": "20261225T011521Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "title": "A Christmas message from the International Space Station",
-      "seendate": "20261225T003609Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "seendate": "20261225T003324Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "seendate": "20261225T002125Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "seendate": "20261225T000000Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "seendate": "20261224T234525Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "seendate": "20261224T233700Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "France"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-      "title": "Kate says need for connection ‘never greater’ in Christmas message",
-      "seendate": "20261224T233104Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "seendate": "20261224T232818Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-      "seendate": "20261224T225645Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "seendate": "20261224T225549Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "seendate": "20261224T223027Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-      "title": "What’s behind the $1 trillion US holiday shopping spree?",
-      "seendate": "20261224T220821Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-      "seendate": "20261224T212916Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "seendate": "20261224T205602Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "seendate": "20261224T205443Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-      "seendate": "20261224T204719Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "seendate": "20261224T203039Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "seendate": "20261224T202459Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "seendate": "20261224T201929Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "seendate": "20261224T195356Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "seendate": "20261224T195223Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-      "seendate": "20261224T193619Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "title": "Why talk of US military action against Cuba is growing",
-      "seendate": "20261224T193036Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-      "title": "Three killed, several injured in Damascus taxi explosion",
-      "seendate": "20261224T192818Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "seendate": "20261224T191756Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "seendate": "20261224T191627Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Canada"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-      "seendate": "20261224T185536Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "seendate": "20261224T185521Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "seendate": "20261224T185114Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Canada"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "seendate": "20261224T183802Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "seendate": "20261224T182953Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
-      "title": "Planned strike by tube workers on New Year’s Eve called off",
-      "seendate": "20261224T181654Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
     }
   ]
 }

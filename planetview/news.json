@@ -1,6 +1,167 @@
 {
-  "updated": "2026-12-26T15:38:17.342Z",
+  "updated": "2026-12-26T20:03:26.199Z",
   "articles": [
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "seendate": "20261226T193134Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "title": "Can the US block China’s access to AI chips?",
+      "seendate": "20261226T190400Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "seendate": "20261226T190359Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "seendate": "20261226T184412Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "seendate": "20261226T182747Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "seendate": "20261226T181843Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "seendate": "20261226T175447Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Saudi Arabia"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "seendate": "20261226T172442Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "seendate": "20261226T172430Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "seendate": "20261226T171046Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "seendate": "20261226T170504Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "seendate": "20261226T165529Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+      "seendate": "20261226T165008Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "seendate": "20261226T164808Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Russia"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+      "seendate": "20261226T164455Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "seendate": "20261226T163926Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "seendate": "20261226T162308Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "seendate": "20261226T161423Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Bangladesh"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "seendate": "20261226T154605Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "seendate": "20261226T154343Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "seendate": "20261226T154201Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+      "title": "King Charles wins Christmas Day TV ratings battle",
+      "seendate": "20261226T154159Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "seendate": "20261226T152740Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -58,13 +219,6 @@
       "sourcecountry": "Russia"
     },
     {
-      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-      "title": "King Charles wins Christmas Day TV ratings battle",
-      "seendate": "20261226T143909Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
       "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
       "seendate": "20261226T143037Z",
@@ -77,13 +231,6 @@
       "seendate": "20261226T140337Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "seendate": "20261226T135026Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Russia"
     },
     {
       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
@@ -101,14 +248,14 @@
     },
     {
       "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
       "seendate": "20261226T131359Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Israel"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "seendate": "20261226T130514Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "Ukraine"
@@ -133,153 +280,6 @@
       "seendate": "20261226T130023Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "seendate": "20261226T123846Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "seendate": "20261226T121742Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "seendate": "20261226T121029Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "seendate": "20261226T120022Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Nigeria"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
-      "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-      "seendate": "20261226T120022Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-      "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-      "seendate": "20261226T120021Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-      "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-      "seendate": "20261226T120020Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "seendate": "20261226T115013Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "seendate": "20261226T113549Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "title": "India’s women Gen Z protesters fighting for change",
-      "seendate": "20261226T113000Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "seendate": "20261226T110021Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "seendate": "20261226T110021Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "seendate": "20261226T103139Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "seendate": "20261226T102509Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Bangladesh"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "title": "China says US must ‘stop threatening Cuba’",
-      "seendate": "20261226T102452Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "seendate": "20261226T100018Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "seendate": "20261226T094832Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "seendate": "20261226T093541Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "seendate": "20261226T090828Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "seendate": "20261226T084641Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Netherlands"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-      "seendate": "20261226T080826Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Italy"
     }
   ]
 }

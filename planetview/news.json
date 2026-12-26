@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-25T22:08:48.748Z",
+  "updated": "2026-12-26T02:35:30.203Z",
   "articles": [
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "seendate": "20261226T021408Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "seendate": "20261226T020346Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "seendate": "20261226T012727Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "seendate": "20261226T010832Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "seendate": "20261226T010103Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "seendate": "20261226T002849Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "seendate": "20261226T001926Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "seendate": "20261226T000000Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "seendate": "20261225T235058Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Turkey"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "title": "AI Disaster Deadlines",
+      "seendate": "20261225T233132Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "seendate": "20261225T230846Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "seendate": "20261225T225457Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "seendate": "20261225T221339Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "seendate": "20261225T215809Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
     {
       "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
       "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
@@ -14,13 +112,6 @@
       "seendate": "20261225T211505Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "seendate": "20261225T211434Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
     },
     {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
@@ -177,20 +268,6 @@
       "sourcecountry": "United Kingdom"
     },
     {
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "seendate": "20261225T151000Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Russia"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "seendate": "20261225T150220Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
       "title": "Potent US Christmas storm knocks out power and disrupts travel",
       "seendate": "20261225T150048Z",
@@ -203,83 +280,6 @@
       "seendate": "20261225T145753Z",
       "domain": "theguardian.com",
       "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "seendate": "20261225T145553Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "seendate": "20261225T142932Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "title": "China launches remote-sensing satellites",
-      "seendate": "20261225T142811Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "seendate": "20261225T141509Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "seendate": "20261225T140120Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-      "seendate": "20261225T140056Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Italy"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "seendate": "20261225T140054Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "seendate": "20261225T132327Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-      "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-      "seendate": "20261225T130054Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "seendate": "20261225T123855Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "seendate": "20261225T122019Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
     }
   ]
 }

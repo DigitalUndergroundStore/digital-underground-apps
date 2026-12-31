@@ -1,12 +1,250 @@
 {
-  "updated": "2026-12-31T17:49:05.504Z",
+  "updated": "2026-12-31T23:25:40.003Z",
   "articles": [
     {
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "seendate": "20261231T232628Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "seendate": "20261231T224810Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "seendate": "20261231T224518Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "seendate": "20261231T222748Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "seendate": "20261231T221426Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "seendate": "20261231T220134Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Arab Emirates"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "seendate": "20261231T214627Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "seendate": "20261231T211756Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "seendate": "20261231T211228Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "seendate": "20261231T210902Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "seendate": "20261231T205600Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "seendate": "20261231T204616Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Pakistan"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "seendate": "20261231T203416Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "seendate": "20261231T202853Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "India"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "seendate": "20261231T202700Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "seendate": "20261231T201531Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "title": "Cities across the world are welcoming 2027",
+      "seendate": "20261231T201431Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "title": "Potentially catastrophic New Year’s storm threatens southern California",
+      "seendate": "20261231T195616Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "seendate": "20261231T195338Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Thailand"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "seendate": "20261231T194242Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "seendate": "20261231T192501Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "seendate": "20261231T192450Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "seendate": "20261231T191822Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "title": "FCC approves second US data centre project in space",
+      "seendate": "20261231T190520Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "title": "One million brave the rain for Sydney’s New Year celebrations",
-      "seendate": "20261231T172839Z",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "seendate": "20261231T190451Z",
       "domain": "theguardian.com",
       "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "seendate": "20261231T185927Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "seendate": "20261231T182438Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "seendate": "20261231T182035Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "seendate": "20261231T181635Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "seendate": "20261231T181352Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Israel"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "seendate": "20261231T180938Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "seendate": "20261231T180129Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "seendate": "20261231T175340Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "seendate": "20261231T175120Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "seendate": "20261231T170913Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
     },
     {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
@@ -25,7 +263,7 @@
     {
       "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
       "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-      "seendate": "20261231T170359Z",
+      "seendate": "20261231T170358Z",
       "domain": "theguardian.com",
       "sourcecountry": "United Kingdom"
     },
@@ -42,244 +280,6 @@
       "seendate": "20261231T170000Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "seendate": "20261231T165852Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "seendate": "20261231T163309Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "seendate": "20261231T161215Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "seendate": "20261231T160531Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "seendate": "20261231T160324Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "seendate": "20261231T155550Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-      "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-      "seendate": "20261231T155105Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "seendate": "20261231T154908Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-      "seendate": "20261231T154613Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "seendate": "20261231T154521Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "seendate": "20261231T154430Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "seendate": "20261231T153806Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "title": "US unemployment claims rise slightly as states recover from system breaches",
-      "seendate": "20261231T153657Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "seendate": "20261231T152422Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "title": "Why has the US banned Chinese cars?",
-      "seendate": "20261231T151636Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "seendate": "20261231T145556Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-      "seendate": "20261231T144908Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "seendate": "20261231T144818Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-      "seendate": "20261231T144628Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-      "seendate": "20261231T144300Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-      "title": "China accused of crackdown on unofficial Christian groups in 2026",
-      "seendate": "20261231T141830Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "seendate": "20261231T135528Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "seendate": "20261231T134853Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "seendate": "20261231T134220Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-      "seendate": "20261231T134141Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "seendate": "20261231T132933Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "title": "Dozens killed after avalanche buries village in Kashmir",
-      "seendate": "20261231T132838Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-      "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-      "seendate": "20261231T132829Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-      "title": "Palestinian-American goes on hunger strike in Israeli detention",
-      "seendate": "20261231T132424Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-      "seendate": "20261231T131906Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-      "seendate": "20261231T130551Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-      "seendate": "20261231T130551Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-      "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "seendate": "20261231T130550Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "seendate": "20261231T130550Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
     }
   ]
 }

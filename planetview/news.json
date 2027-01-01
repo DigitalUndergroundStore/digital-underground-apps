@@ -1,12 +1,201 @@
 {
-  "updated": "2026-12-31T23:25:40.003Z",
+  "updated": "2027-01-01T03:58:18.064Z",
   "articles": [
+    {
+      "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+      "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "seendate": "20270101T031635Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "seendate": "20270101T025211Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "seendate": "20270101T024711Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "seendate": "20270101T024544Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "seendate": "20270101T024308Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "seendate": "20270101T022631Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Australia"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "seendate": "20270101T021825Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "seendate": "20270101T021114Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "New Zealand"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "seendate": "20270101T014318Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "seendate": "20270101T014126Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "seendate": "20270101T013418Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "seendate": "20270101T011005Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "seendate": "20270101T010855Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "seendate": "20270101T010539Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Ukraine"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "seendate": "20270101T010227Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United States"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "title": "Betting on the Cuba strike: What we know",
+      "seendate": "20270101T005806Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "seendate": "20270101T003844Z",
+      "domain": "bbc.co.uk",
+      "sourcecountry": "South Africa"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "seendate": "20270101T003237Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Kenya"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "seendate": "20270101T001715Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Canada"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+      "seendate": "20270101T001617Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+      "title": "Danes brave icy North Sea for New Year’s Eve swim",
+      "seendate": "20270101T000657Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+      "title": "New Traitors contestants include professional poker player and wrestler",
+      "seendate": "20270101T000104Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+      "seendate": "20270101T000000Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "seendate": "20261231T232628Z",
+      "seendate": "20261231T234915Z",
       "domain": "bbc.co.uk",
       "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "seendate": "20261231T234725Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "China"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "seendate": "20261231T234546Z",
+      "domain": "aljazeera.com",
+      "sourcecountry": "Qatar"
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "seendate": "20261231T233003Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "seendate": "20261231T232027Z",
+      "domain": "theguardian.com",
+      "sourcecountry": "Canada"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
@@ -41,7 +230,7 @@
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "seendate": "20261231T220134Z",
       "domain": "bbc.co.uk",
-      "sourcecountry": "United Arab Emirates"
+      "sourcecountry": "United Kingdom"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -52,7 +241,7 @@
     },
     {
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
       "seendate": "20261231T211756Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
@@ -89,195 +278,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
       "seendate": "20261231T203416Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "seendate": "20261231T202853Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "India"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "seendate": "20261231T202700Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "seendate": "20261231T201531Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "title": "Cities across the world are welcoming 2027",
-      "seendate": "20261231T201431Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "seendate": "20261231T195616Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "seendate": "20261231T195338Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Thailand"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-      "seendate": "20261231T194242Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "seendate": "20261231T192501Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "seendate": "20261231T192450Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "seendate": "20261231T191822Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "title": "FCC approves second US data centre project in space",
-      "seendate": "20261231T190520Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "seendate": "20261231T190451Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "seendate": "20261231T185927Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United States"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "seendate": "20261231T182438Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "seendate": "20261231T182035Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "China"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "seendate": "20261231T181635Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Qatar"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "seendate": "20261231T181352Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Israel"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "seendate": "20261231T180938Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "seendate": "20261231T180129Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Australia"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "seendate": "20261231T175340Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "seendate": "20261231T175120Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "seendate": "20261231T170913Z",
-      "domain": "bbc.co.uk",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "seendate": "20261231T170628Z",
-      "domain": "aljazeera.com",
-      "sourcecountry": "Ukraine"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "seendate": "20261231T170515Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-      "seendate": "20261231T170358Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-      "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-      "seendate": "20261231T170001Z",
-      "domain": "theguardian.com",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "title": "What’s next for the global economy in 2027?",
-      "seendate": "20261231T170000Z",
       "domain": "aljazeera.com",
       "sourcecountry": "Qatar"
     }
